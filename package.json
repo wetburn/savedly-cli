@@ -1,0 +1,37 @@
+{
+  "name": "savedly",
+  "version": "1.0.0",
+  "description": "Upload any file to SAVEDLY from your terminal and get a shareable link. No sign-up, no size limit.",
+  "bin": {
+    "savedly": "bin/savedly.js"
+  },
+  "type": "commonjs",
+  "keywords": [
+    "savedly",
+    "file-sharing",
+    "file-upload",
+    "file-hosting",
+    "cli",
+    "share-files",
+    "transfer",
+    "wetransfer-alternative",
+    "upload",
+    "send-large-files"
+  ],
+  "homepage": "https://savedly.net",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wetburn/savedly-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wetburn/savedly-cli/issues"
+  },
+  "author": "SAVEDLY (https://savedly.net)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin"
+  ]
+}
